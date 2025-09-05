@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "90505766677",
+    "project_id": "siperyanadmin",
+    "storage_bucket": "siperyanadmin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90505766677:android:755afc97cf74bb5928eb1c",
+        "android_client_info": {
+          "package_name": "com.example.apk_pln"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVUxhdOQ4wLI2g8Sk_RN6rFWkVTicNSUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
